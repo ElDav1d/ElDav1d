@@ -1,102 +1,39 @@
-# Hi there 👋, my name is David
-### I'm a passionate Product Oriented Front End Engineer
+# David Vivó
 
-🧑‍💻🧱⚒️🖌 Besides software craftsmanship, 🎧🎸 I also love making and listening music.          
+Software Engineer (Frontend) based in Valencia, Spain. I build product interfaces with React and TypeScript, with a focus on design systems, accessibility and tests.
 
-📖 I consider myself a life-long learner.
+Frontend engineer with 7+ years building web interfaces with different tech stacks, specialized in React and TypeScript. My Fine Arts background means I have worked as both designer and implementer.
 
-⚛️ Now I’m a React.js developer with the core fundamentals of JavaScript, providing resilient features with REST API on top.
+## How I work
 
-😄 Yet I prefer discuss about programming good products, instead of what language or framework is the best.
+- Test first and outside-in: the tests describe what the user does, through accessible roles.
+- Accessibility is part of the definition of done.
+- I work with coding agents and review what they produce before it gets merged. I use AI to move faster, keep the judgment and invest time in what's truly important: deliver user oriented high-quality products.
 
-## Latest Pet Projects
+## Selected work
 
-### Playing with Marvel API
----
+### pokedex-e2e
 
-## ⚠️ Important Note: Mock Data
+A React and TypeScript practice project: a hexagonal architecture refactor with unit tests for each layer and user-oriented tests at page level, and an accessible virtualized grid with unit and performance tests.
 
-This project originally consumed the official Marvel API, which has been discontinued.
-To maintain functionality and showcase the `eldav1d-marvel-ui` Design System capabilities,
-the application now uses statically mocked data.
+[Repository](https://github.com/ElDav1d/pokedex-e2e)
 
-More info on at project's README
+### eldav1d-marvel-ui
 
-## 🎯 For recruiters & hiring managers
-### ✅ UI Component Library unaffected
+An accessible UI library in React and TypeScript, structured with Atomic Design, documented in Storybook and published on npm.
 
-The UI component library extracted from this project —  
-👉 **eldav1d-marvel-ui** — **is fully functional** and unaffected by the API shutdown.
+[Repository](https://github.com/ElDav1d/eldav1d-marvel-ui) · [npm](https://www.npmjs.com/package/eldav1d-marvel-ui)
 
-It is the part of the project that best represents my work as a **Design System / UI Engineer**.
+### playing-with-marvel-api
 
-🔗 **NPM:** https://www.npmjs.com/package/eldav1d-marvel-ui  
-🔗 **GitHub repo:** https://github.com/ElDav1d/eldav1d-marvel-ui
+The React and TypeScript app that library was extracted from. Tested with React Testing Library from the user's point of view. It runs on mocked data since the public API it used was retired.
 
-This library demonstrates my work in:
+[Repository](https://github.com/ElDav1d/playing-with-marvel-api)
 
-- Design System architecture
-- Component API design
-- Accessibility-driven UI patterns
-- Reusable composition patterns
-- TypeScript + React component engineering
-- Scalable design tokens and theming
+## Earlier full-stack work
 
----
+Two projects from my 2023 bootcamp, built in a pair: [CoverGig](https://github.com/Pepirob/gig-equipment-rental-client), a React app on a Node.js, Express and MongoDB API with JWT authentication ([server](https://github.com/Pepirob/gig-equipment-rental-server)), and [DiscoLect](https://github.com/Pepirob/discolect), a server-rendered Express and MongoDB app.
 
-### PROJECT DESCRIPTION
+## Contact
 
-This project is a SPA built with React, TypeScript and TailwindCSS which mimics the look and feel of [the official Marvel Characters' page](https://www.marvel.com/characters).
-
-It fetches data from the Marvel API and allows users to navigate through a list of characters to a character detail page.
-
-Link to [Playing with Marvel API's repo](https://github.com/ElDav1d/playing-with-marvel-api)
-
-It's tested with Jest and React Testing Library with a user interaction approach.
-
-The purpose on it is practicing and showcasing my Accesible UI Development skills and sensibility, by keeping high standards of software quality.  
-
-In order to abstract both domain and presentational logic, I'm extracting the UI patterns on its own UI components library [eldav1d-marvel-ui](https://www.npmjs.com/package/eldav1d-marvel-ui). This is also an ongoing effort. You can check it's progress on [its own eldav1d-marvel-ui repo](https://github.com/ElDav1d/eldav1d-marvel-ui)
-
-
-### [CoverGig](https://covergig.netlify.app/)
-
-CoverGig is a MERN app for music equipment rental among particulars. Its purpose is facilitating the backline coverage on small gigs.
-
-Link to Front End repo: https://github.com/Pepirob/gig-equipment-rental-client
-
-Link to Back End repo: https://github.com/Pepirob/gig-equipment-rental-server
-
-In collaboration with the awesome [Jose Luis Piñero](https://github.com/Pepirob)
-
-### [DiscoLect](https://discolect.cyclic.app/)
-
-DiscoLect is platform for amateur music album reviewing powered by Spotifuy API and built with  MVC patterns built over a Express JS, MongoDB, Mongoose and HBS stack.
-
-In collaboration with the awesome [Jose Luis Piñero](https://github.com/Pepirob)
-
-Link to repo: https://github.com/Pepirob/discolect
-
-### [Rifflord Doomskulls Catcher](https://eldav1d.github.io/riff-lord-doomskulls-catcher/)
-
-A vertical oriented game where player moves horizontally, picking bonus items and avoiding collisions.It is ta deep diving into OOP patterns upon SOLID, CLEAN and AGILE principles; by only Vanilla JS programing on HTML 2d Canvas.
-
-Link to repo: https://github.com/ElDav1d/riff-lord-doomskulls-catcher
-
-## My Current Skills
-* React.js
-* JavaScript ES6
-* TypeScript
-* HTML5
-* CSS3
-* Express.js
-* MongoDB
-* Node.js
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ElDav1d)](https://github.com/anuraghazra/github-readme-stats)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ElDav1d&show_icons=true)  
-
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=ElDav1d)  
-
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/ElDav1d)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/david-vivo/)  
+[LinkedIn](https://www.linkedin.com/in/david-vivo/)

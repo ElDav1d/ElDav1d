@@ -22,7 +22,7 @@ A React and TypeScript practice project: a hexagonal architecture refactor with 
 
 An accessible UI library in React and TypeScript, structured with Atomic Design, documented in Storybook and published on npm.
 
-[Repository](https://github.com/ElDav1d/eldav1d-marvel-ui) · [npm](https://www.npmjs.com/package/eldav1d-marvel-ui)
+[Repository](https://github.com/ElDav1d/eldav1d-marvel-ui) · [Storybook](https://eldav1d.github.io/eldav1d-marvel-ui/) · [npm](https://www.npmjs.com/package/eldav1d-marvel-ui)
 
 ### playing-with-marvel-api
 

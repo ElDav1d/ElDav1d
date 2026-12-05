@@ -28,7 +28,7 @@ An accessible UI library in React and TypeScript, structured with Atomic Design,
 
 The React and TypeScript app that library was extracted from. Tested with React Testing Library from the user's point of view. It runs on mocked data since the public API it used was retired.
 
-[Repository](https://github.com/ElDav1d/playing-with-marvel-api)
+[Repository](https://github.com/ElDav1d/playing-with-marvel-api) · [Live demo](https://eldav1d.github.io/playing-with-marvel-api/)
 
 ## Earlier full-stack work
 
